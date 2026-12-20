@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Papirna postaja</title>
+    <meta name="description" content="Kontaktirajte Papirno postajo iz Krškega. Veseli bomo vašega sporočila.">
+    <meta property="og:title" content="Kontakt - Papirna postaja">
+    <meta property="og:description" content="Pošljite nam vprašanje ali predlog za sodelovanje.">
+    <link rel="stylesheet" href="slog.css">
+</head>
+<body>
+<main>
+    <div class="naslovnica podstran">
+        <header>
+            <div class="logo">
+                <img src="https://cdn-icons-png.flaticon.com/512/57/57581.png">
+            </div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="preference.html">Preference</a>
+                <a href="kontakt.html">Kontakt</a>
+            </nav>
+        </header>
+
+        <div class="glavni-napis">
+            <h1>Kontakt</h1>
+        </div>
+    </div>
+
+    <section class="uvod">
+        <h2>Pišite nam</h2>
+
+        <p>
+            Imate vprašanje ali želite sodelovati z nami?
+            Pošljite nam sporočilo!
+        </p>
+
+        <form action="mailto:info@papirnapostaja.si"
+              method="post"
+              enctype="text/plain">
+
+            <label for="ime">Ime:</label>
+            <input type="text" id="ime" name="ime" required>
+
+            <label for="email">E-pošta:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="sporocilo">Sporočilo:</label>
+            <textarea id="sporocilo" name="sporocilo"
+                      rows="6" required></textarea>
+
+            <button type="submit">Pošlji sporočilo</button>
+        </form>
+    </section>
+
+    <footer>
+        Gal Hribar
+    </footer>
+</main>
+</body>
+</html>

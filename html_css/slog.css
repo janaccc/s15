@@ -206,3 +206,77 @@ footer {
     }
 
 }
+
+.ponudba {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+
+.ponudba-kartica {
+    flex: 1;
+    background-color: #e5e5e5;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+@media (max-width: 700px) {
+    .ponudba {
+        flex-direction: column;
+    }
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 550px;
+    background-color: #f5f5f5;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #ddd;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+form label {
+    font-size: 15px;
+    font-weight: bold;
+    color: #263d2b;
+    margin-top: 5px;
+}
+
+form input,
+form textarea {
+    padding: 14px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    background-color: white;
+    transition: 0.3s;
+    outline: none;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #263d2b;
+    box-shadow: 0 0 5px rgba(38, 61, 43, 0.2);
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+form button {
+    background-color: #263d2b;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
