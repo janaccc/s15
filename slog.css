@@ -1,0 +1,208 @@
+body {
+    margin: 0;
+    background-color: #e5e5e5;
+    color: black;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    max-width: 1700px;
+    margin: auto;
+    padding: 40px;
+}
+
+.naslovnica {
+    height: 750px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    background-image: url("https://slovenia-outdoor.com/wp-content/uploads/2019/09/Velenje_mainphoto_001.jpg");
+}
+
+
+.logo {
+    position: relative;
+    z-index: 3;
+    background-color: white;
+    color: #263d2b;
+    width: 65px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+    border-radius: 15px;
+    margin:50px;
+}
+
+.logo img{
+max-height: 50px;
+max-width: 50px;
+}
+
+header {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    gap: 20px;
+    margin:50px;
+    font-weight:bold;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 5px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    background-color: #ef7048;
+}
+
+.glavni-napis {
+    text-align: center;
+    position: absolute;
+    top: 100px;
+    left: 0;
+    width: 100%;
+}
+
+.glavni-napis h1 {
+    color: white;
+    font-size: 150px;
+    line-height: 0.85;
+    margin: 0;
+    font-weight: bold;
+}
+
+.krogec {
+    background-color: #f4774c;
+    color: white;
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    position: absolute;
+    top: 120px;
+    left: 60%;
+}
+
+.spodnja-slika {
+    width: 350px;
+    height: 220px;
+    position: absolute;
+    right: 20px;
+    bottom: 0;
+    border: 3px solid white;
+    border-radius: 15px;
+    overflow: hidden;
+    margin:12px;
+}
+
+.spodnja-slika img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+
+.predvajaj {
+    background-color: white;
+    color: black;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 80px;
+    left: 150px;
+}
+
+.uvod {
+    background-color: white;
+    padding: 40px;
+    margin-top: 25px;
+}
+
+.uvod h2 {
+    font-size: 30px;
+}
+
+.uvod p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+footer {
+    background-color: white;
+    border-top: 2px solid #263d2b;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+@media (max-width: 700px) {
+
+    main {
+        padding: 10px;
+    }
+
+    .naslovnica {
+        height: 600px;
+    }
+
+    header {
+        padding: 15px;
+        align-items: flex-start;
+    }
+
+    nav {
+        max-width: 220px;
+        padding: 12px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .glavni-napis {
+        top: 170px;
+    }
+
+    .glavni-napis h1 {
+        font-size: 65px;
+    }
+
+
+    .spodnja-slika {
+        width: 200px;
+        height: 130px;
+    }
+
+    .predvajaj {
+        top: 40px;
+        left: 80px;
+    }
+
+}
